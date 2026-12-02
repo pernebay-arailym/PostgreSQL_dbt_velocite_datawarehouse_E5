@@ -1,0 +1,151 @@
+station_id,nom,quartier,latitude,longitude,capacite_bornes,date_mise_en_service
+1,Station rue Nathalie Delorme,Université,43.619702,1.417183,19,2019-03-09
+2,Station rue Monique Lejeune,Centre-ville,43.609739,1.41818,21,2019-05-14
+3,Station chemin de Rossi,Centre-ville,43.580377,1.404428,33,2019-03-15
+4,Station avenue Monnier,Les Arènes,43.658589,1.460463,29,2019-03-12
+5,Station boulevard Nathalie Chauvet,Rive Gauche,43.653373,1.413719,24,2019-05-10
+6,Station chemin Devaux,Centre-ville,43.613943,1.420968,28,2019-05-23
+7,Station chemin de Paul,Gare,43.628358,1.454155,39,2019-04-15
+8,Station rue Lagarde,Université,43.581432,1.449339,20,2019-04-24
+9,Station avenue de Lacombe,Zone d'Activités Est,43.590899,1.441254,29,2019-05-14
+10,Station rue de Rossi,Parc Nord,43.573941,1.448738,33,2019-04-14
+11,Station avenue Boyer,Parc Nord,43.632933,1.412161,29,2019-04-07
+12,Station avenue Chantal Denis,Zone d'Activités Est,43.636149,1.471992,12,2019-03-02
+13,Station rue de Ledoux,Rive Gauche,43.626891,1.409043,12,2019-05-24
+14,Station avenue Vincent Barre,Hôpital,43.529194,1.460599,17,2019-03-11
+15,Station chemin Launay,Hôpital,43.616567,1.381994,35,2019-03-15
+16,Station chemin Hélène Benoit,Zone d'Activités Est,43.625343,1.438543,19,2019-03-20
+17,Station rue Lucas Fournier,Port,43.609151,1.480006,17,2019-05-17
+18,Station rue de Ledoux,Les Arènes,43.608679,1.479105,16,2019-05-28
+19,Station chemin Bodin,Centre-ville,43.637948,1.404447,21,2019-05-02
+20,Station boulevard Suzanne Munoz,Vieux Bourg,43.602048,1.442497,18,2019-03-22
+21,Station boulevard Frédéric Rémy,Gare,43.566181,1.467139,27,2019-03-07
+22,Station boulevard de Valette,Les Terrasses,43.626883,1.422415,24,2019-04-10
+23,Station rue Barthelemy,Les Terrasses,43.601444,1.399449,16,2019-04-08
+24,Station rue Luc Tessier,Plaine Sud,43.547114,1.398076,37,2019-05-02
+25,Station boulevard Virginie Techer,Hôpital,43.646955,1.46489,12,2019-05-22
+26,Station chemin Chevallier,Rive Gauche,43.598059,1.50173,32,2019-05-18
+27,Station chemin de Daniel,,43.632233,1.502042,26,2019-03-08
+28,Station avenue de Roy,Vieux Bourg,43.538826,1.454099,19,2019-04-10
+29,Station rue de Rémy,Rive Gauche,43.632607,1.448566,12,2019-03-12
+30,Station boulevard Torres,Les Terrasses,43.554391,1.399473,35,2019-05-08
+31,Station rue Giraud,Rive Gauche,43.613952,1.399901,39,2019-05-06
+32,Station rue Navarro,Les Terrasses,43.594144,1.46446,23,2019-03-28
+33,Station rue de Marty,Hôpital,43.579729,1.44248,34,2019-05-15
+34,Station rue Pierre,Université,43.571213,1.417986,27,2019-03-16
+35,Station rue Marine Pinto,Rive Gauche,43.655707,1.379957,30,2019-03-08
+36,Station chemin de Leduc,Plaine Sud,43.62548,1.520034,19,2019-05-22
+37,Station avenue de Dupré,Plaine Sud,43.616924,1.432283,26,2019-05-03
+38,Station rue Zoé Guérin,Hôpital,43.626137,1.425032,26,2019-05-25
+39,Station chemin Roger Dufour,Les Arènes,43.628509,1.463891,38,2019-03-02
+40,Station chemin de Laine,Parc Nord,43.609558,1.441024,20,2019-03-05
+41,Station avenue Carpentier,Plaine Sud,43.595988,1.404622,21,2019-04-18
+42,Station avenue Schmitt,Hôpital,43.614582,1.47139,27,2019-04-18
+43,Station rue de Julien,Centre-ville,43.587253,1.312433,32,2019-03-06
+44,Station rue Inès Potier,Vieux Bourg,43.605482,1.449913,16,2019-04-22
+45,Station avenue de Traore,Les Terrasses,43.610611,1.465201,12,2019-03-30
+46,Station rue de Lemaire,Les Terrasses,43.612703,1.500036,39,2019-04-08
+47,Station rue Paul,Zone d'Activités Est,43.654506,1.442672,34,2019-04-22
+48,Station rue Bousquet,Gare,43.63282,1.384507,24,2019-05-17
+49,Station rue de Bodin,Rive Gauche,43.630196,1.419452,20,2019-04-04
+50,Station rue Coulon,Parc Nord,43.581022,1.472263,14,2019-03-11
+51,Station rue de Renard,Les Terrasses,43.621674,1.454403,17,2019-05-03
+52,Station rue Maurice,Centre-ville,43.590573,1.478579,22,2019-03-26
+53,Station boulevard Guilbert,Les Arènes,43.586795,1.462672,30,2019-04-16
+54,Station rue de Valentin,Zone d'Activités Est,43.591646,1.448008,18,2019-03-17
+55,Station boulevard Arnaud,Hôpital,43.624217,1.464019,24,2019-05-06
+56,Station chemin de Martin,Zone d'Activités Est,43.570373,1.466458,24,2019-03-07
+57,Station chemin Leroy,Les Terrasses,43.597534,1.406428,19,2019-03-30
+58,Station rue Duval,Hôpital,43.628532,1.471122,21,2019-05-11
+59,Station boulevard de Maillet,Plaine Sud,43.591524,1.414848,22,2019-04-10
+60,Station rue de Delorme,Plaine Sud,43.616585,1.481503,35,2019-04-14
+61,Station rue Pinto,Gare,43.562712,1.357643,29,2019-05-05
+62,Station avenue Bouvier,Centre-ville,43.568135,1.41128,12,2019-04-24
+63,Station avenue Luce Navarro,Zone d'Activités Est,43.583648,1.466383,13,2019-05-04
+64,Station rue de Alexandre,Université,43.580353,1.459187,12,2019-04-12
+65,Station avenue de Humbert,Gare,43.595367,1.417071,26,2019-04-01
+66,Station rue de Lacroix,Hôpital,43.596403,1.510308,30,2019-05-27
+67,Station chemin Chauvin,Université,43.592579,1.475397,31,2019-05-08
+68,Station rue Hamon,Hôpital,43.538442,1.501949,12,2019-05-13
+69,Station rue Georges Daniel,Vieux Bourg,43.602465,1.481866,19,2019-05-01
+70,Station rue de Leleu,Centre-ville,43.575931,1.480973,13,2019-03-24
+71,Station boulevard Humbert,Parc Nord,43.659837,1.462276,15,2019-04-21
+72,Station rue de Benoit,Les Terrasses,43.562376,1.397493,22,2019-03-03
+73,Station avenue de Lenoir,Rive Gauche,43.566772,1.445598,37,2019-04-11
+74,Station boulevard Susan Girard,Les Terrasses,43.568569,1.450926,18,2019-04-11
+75,Station chemin Alain Gros,Zone d'Activités Est,43.592252,1.494555,21,2019-03-25
+76,Station boulevard Pierre Martineau,Université,43.604328,1.50363,19,2019-04-22
+77,Station rue de Jean,Vieux Bourg,43.65444,1.389397,16,2019-04-27
+78,Station rue de Perret,Parc Nord,43.66686,1.473615,38,2019-04-22
+79,Station rue Roger,Parc Nord,43.609354,1.466628,36,2019-04-24
+80,Station chemin Le Gall,Les Terrasses,43.604734,1.464779,26,2019-04-08
+81,Station avenue Isaac Étienne,Port,43.566895,1.454192,17,2019-05-08
+82,Station avenue Claudine Bonneau,Gare,43.57312,1.417998,26,2019-05-09
+83,Station rue Auguste Pires,Les Arènes,43.602525,1.4805,36,2019-05-21
+84,Station rue Marchal,Gare,43.587979,1.394242,40,2019-04-28
+85,Station rue Corinne Munoz,Zone d'Activités Est,43.569734,1.440678,24,2019-05-07
+86,Station rue Delmas,Centre-ville,43.605998,1.460326,39,2019-05-17
+87,Station rue Suzanne Maillard,Port,43.616161,1.367659,23,2019-04-23
+88,Station rue Prévost,Université,43.624723,1.545737,36,2019-05-25
+89,Station boulevard de Dos Santos,Plaine Sud,43.63357,1.360049,21,2019-04-07
+90,Station boulevard Guillon,Parc Nord,43.570615,1.457188,37,2019-05-25
+91,Station avenue Henry,Les Arènes,43.611393,1.452312,33,2023-06-19
+92,Station chemin de Gay,Vieux Bourg,43.600094,1.498532,37,2022-03-20
+93,Station rue de Salmon,Zone d'Activités Est,43.591214,1.494091,28,2021-08-01
+94,Station rue Buisson,Parc Nord,43.571591,1.380569,30,2020-07-01
+95,Station rue Hoareau,Hôpital,43.581075,1.444668,26,2023-04-16
+96,Station boulevard de Cordier,Gare,43.647079,1.465084,15,2022-09-21
+97,Station boulevard Simone Giraud,Gare,43.582608,1.496226,34,2021-09-17
+98,Station rue de Courtois,Centre-ville,43.640566,1.398901,21,2019-12-31
+99,Station chemin Jeanne Hamon,Hôpital,43.597071,1.466249,19,2022-01-17
+100,Station rue Anne Chauvin,Zone d'Activités Est,43.583265,1.47649,12,2023-03-16
+101,Station chemin Constance Barbe,Parc Nord,43.613822,1.443301,26,2020-08-02
+102,Station rue Valette,Centre-ville,43.559081,1.454883,20,2020-05-12
+103,Station rue Astrid Bigot,Port,43.59282,1.438025,39,2023-09-28
+104,Station chemin de Renault,Rive Gauche,43.597954,1.412811,23,2022-02-25
+105,Station rue de Bigot,Gare,43.614015,1.410659,29,2022-02-14
+106,Station boulevard de Vincent,Gare,43.594822,1.434802,38,2022-08-13
+107,Station avenue Valérie Gilles,Hôpital,43.596627,1.38489,28,2022-01-09
+108,Station chemin Pasquier,Hôpital,43.559255,1.413292,33,2021-02-23
+109,Station rue de Guibert,Les Arènes,43.600606,1.457647,33,2022-03-02
+110,Station chemin Marie Tanguy,Plaine Sud,43.588271,1.394168,16,2020-07-20
+111,Station rue Bodin,Rive Gauche,43.600613,1.424268,19,2020-08-06
+112,Station avenue Raynaud,Rive Gauche,43.564792,1.496629,36,2023-04-22
+113,Station chemin Paul Jourdan,Port,43.587823,1.425365,35,2021-09-30
+114,Station avenue de Rousset,Université,43.584005,1.428279,35,2020-12-13
+115,Station rue Christiane Marchal,Parc Nord,43.600136,1.42995,35,2023-06-19
+116,Station boulevard Imbert,Plaine Sud,43.602176,1.432116,26,2020-05-22
+117,Station rue Olivie Ramos,Hôpital,43.594919,1.460096,38,2023-08-30
+118,Station rue Briand,Université,43.558852,1.404698,15,2023-08-02
+119,Station chemin de Aubert,Vieux Bourg,43.609684,1.474946,13,2022-07-09
+120,Station boulevard Adam,Rive Gauche,43.616581,1.454283,26,2022-07-15
+121,Station chemin Leconte,Centre-ville,43.569045,1.451249,28,2021-04-09
+122,Station rue de Gay,Centre-ville,43.582012,1.441502,14,2023-07-18
+123,Station rue Delannoy,Plaine Sud,43.625076,1.499658,26,2023-10-22
+124,Station chemin Daniel Pinto,Gare,43.59796,1.466169,32,2021-12-27
+125,Station rue Allain,Rive Gauche,43.653365,1.464703,40,2023-03-25
+126,Station rue Océane Collin,Hôpital,43.608092,1.419281,20,2022-09-24
+127,Station rue de Hubert,Rive Gauche,43.593984,1.489255,32,2021-11-20
+128,Station rue de Gaillard,Plaine Sud,43.623901,1.522406,33,2021-08-26
+129,Station rue Thérèse Lemonnier,Les Terrasses,43.592248,1.426794,37,2022-09-19
+130,Station rue Gilles Maillot,Centre-ville,43.591754,1.400857,25,2021-09-21
+131,Station chemin Louise Bonnin,Centre-ville,43.552649,1.490134,14,2019-10-21
+132,Station boulevard Valentine Hamel,Zone d'Activités Est,43.617145,1.451066,28,2023-09-11
+133,Station rue Marion,Port,43.597307,1.457753,22,2020-01-17
+134,Station avenue Guillaume Colas,Université,43.61002,1.456873,12,2021-01-03
+135,Station rue Corinne Boucher,Port,43.623921,1.511046,29,2023-01-15
+136,Station boulevard Payet,Gare,43.665552,1.49722,16,2021-04-15
+137,Station avenue de Traore,Plaine Sud,43.642531,1.574545,30,2020-02-09
+138,Station rue de Marchand,Gare,43.599907,1.448134,35,2023-02-22
+139,Station rue Fleury,Rive Gauche,43.589312,1.492953,13,2023-08-30
+140,Station boulevard Potier,Port,43.608357,1.444408,18,2021-02-24
+141,Station avenue Laporte,Zone d'Activités Est,43.571247,1.438616,36,2023-04-13
+142,Station rue Christelle Meyer,Zone d'Activités Est,43.605754,1.466773,19,2023-03-24
+143,Station chemin Célina Perrot,Université,43.611466,1.431635,26,2022-04-03
+144,Station avenue Margaret Blin,Gare,43.607656,1.447892,40,2022-08-17
+145,Station boulevard Madeleine David,Port,43.623947,1.509098,36,2021-09-11
+146,Station chemin de Lemoine,Les Arènes,43.611599,1.395682,34,2020-09-01
+147,Station avenue Lucie Alves,Plaine Sud,43.642706,1.469706,28,2022-01-09
+148,Station avenue de Marchal,Zone d'Activités Est,43.658889,1.421174,18,2023-02-01
+149,Station rue Guillou,Les Arènes,43.602198,1.493421,31,2019-09-21
+150,Station boulevard de Royer,Les Arènes,43.557162,1.397239,36,2022-06-11
