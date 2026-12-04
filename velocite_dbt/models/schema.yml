@@ -1,0 +1,47 @@
+version: 2
+
+models:
+  - name: dim_date
+    columns:
+      - name: date_sk
+        tests: [not_null, unique]
+  - name: dim_station
+    columns:
+      - name: station_sk
+        tests: [not_null, unique]
+      - name: station_id
+        tests: [not_null, unique]
+  - name: dim_velo
+    columns:
+      - name: velo_sk
+        tests: [not_null, unique]
+      - name: velo_id
+        tests: [not_null, unique]
+  - name: dim_abonne
+    columns:
+      - name: abonne_sk
+        tests: [not_null, unique]
+      - name: abonne_id_hash
+        tests: [not_null, unique]
+  - name: fact_trajets
+    columns:
+      - name: trajet_sk
+        tests: [not_null, unique]
+      - name: date_depart_sk
+        tests: [not_null]
+  - name: fact_paiements
+    columns:
+      - name: paiement_sk
+        tests: [not_null, unique]
+      - name: date_paiement_sk
+        tests: [not_null]
+  - name: fact_maintenance
+    columns:
+      - name: intervention_sk
+        tests: [not_null, unique]
+      - name: date_intervention_sk
+        tests: [not_null]
+  - name: fact_meteo_quotidienne
+    columns:
+      - name: date_sk
+        tests: [not_null, unique]
